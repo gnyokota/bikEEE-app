@@ -1,0 +1,29 @@
+{
+  "name": "bikeee-api",
+  "version": "1.0.0",
+  "description": "Coding challenge BikEEE",
+  "main": "index.js",
+  "author": "Giovana Yokota",
+  "license": "MIT",
+  "scripts": {
+    "build": "rm -rf dist && tsc",
+    "dev": "nodemon --watch src -e ts --exec ts-node -r dotenv/config src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.17.1",
+    "node-postgres": "^0.6.2",
+    "postgres-migrations": "^5.1.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.12",
+    "@types/express": "^4.17.11",
+    "@types/node": "^15.0.2",
+    "@types/pg": "^7.14.11",
+    "dotenv": "^9.0.1",
+    "nodemon": "^2.0.7",
+    "ts-node": "^9.1.1",
+    "typescript": "^4.2.4"
+  }
+}
