@@ -1,0 +1,45 @@
+@import "../../variables";
+
+#filterbar {
+  background-color: $primary;
+  width: 100vw;
+  height: 4rem;
+}
+
+.filterbar {
+  height: 100%;
+  margin: 1rem 14rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  &__span {
+    color: $white;
+    font-family: 2rem;
+    font-weight: bold;
+  }
+
+  &__select {
+    background-color: $secondary;
+    border: 1px solid $border;
+    padding: 0.3rem 1rem;
+    color: $text;
+    font-size: 1rem;
+    border-radius: 8px;
+
+    input[type="text"] {
+      color: $text;
+      font-size: 1rem;
+    }
+  }
+}
+
+@media only screen and (min-device-width: 375px) and (max-device-width: 812px) and (-webkit-min-device-pixel-ratio: 3) {
+  #filterbar {
+    height: 6rem;
+  }
+
+  .filterbar {
+    margin: 1rem;
+  }
+}

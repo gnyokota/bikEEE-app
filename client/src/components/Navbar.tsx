@@ -18,14 +18,14 @@ const Navbar = () => {
         </div>
         <ul className="navbar__list">
           <li className="navbar__list__item">
-            <button className="btn__secondary">Registrieren</button>
+            <button className="btn__secondary">Register</button>
           </li>
           <li className="navbar__list__item">
             <span>oder</span>
           </li>
           <li className="navbar__list__item">
             <button className="btn__primary">
-              <i className="far fa-user"></i>EinLoggen
+              <i className="far fa-user"></i>Login
             </button>
           </li>
         </ul>

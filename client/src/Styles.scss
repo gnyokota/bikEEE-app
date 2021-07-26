@@ -11,7 +11,8 @@
   &__primary {
     color: $white;
     background-color: $primary;
-    height: 44px;
+    min-height: 44px;
+    min-width: 100px;
     padding: 0.25rem 1rem;
     font-weight: 700;
     font-size: 0.8rem;
@@ -33,7 +34,8 @@
   &__secondary {
     color: $primary;
     background-color: $white;
-    height: 44px;
+    min-height: 44px;
+    min-width: 100px;
     padding: 0.25rem 1.2rem;
     font-weight: 700;
     font-size: 0.8rem;
