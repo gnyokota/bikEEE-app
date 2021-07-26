@@ -16,3 +16,6 @@ app.get("/", (req: Request, res: Response) => {
 app.listen(PORT, () => {
   console.log(`server running on port:${PORT}`);
 });
+
+// docker-compose up
+// docker-compose down -v
