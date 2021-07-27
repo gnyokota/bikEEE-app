@@ -54,7 +54,7 @@ Your app is ready to be deployed!
 
 See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### Additional topics you would tackle:
+### Additional topics I will tackle:
 
 1. The docker files are a further step, they will allow me to connect my Web App with the database. Tehrefore instead of getting the data from the .csv file, I will get the data from de DB.
 
