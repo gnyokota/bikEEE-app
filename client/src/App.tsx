@@ -6,17 +6,15 @@ import OverviewScreeen from "./components/Overview/OverviewScreeen";
 
 import "./Styles.scss";
 
-export type OverviewData = {
-  ID: number;
+export type FinalOverviewData = {
   Make: string;
   Model: string;
-  Price: number;
-  UserID: number;
-  Date: Date;
+  advertisedFrequency: number;
+  averagePrice: number;
 };
 
 const App = () => {
-  const [overviewData, setOverviewData] = useState<OverviewData[]>([]);
+  const [overviewData, setOverviewData] = useState<FinalOverviewData[]>([]);
   const [isLoading, setIsLoading] = useState<boolean>(true);
 
   const fecthOverviewData = async () => {

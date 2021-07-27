@@ -1,19 +1,19 @@
 import { useEffect, useState } from "react";
 
-import { FinalOverviewData } from "./OverviewScreeen";
+import { FinalOverviewData } from "../../App";
 
 import "./styles/Overview.scss";
 
 type Props = {
-  sortedData: FinalOverviewData[];
+  overviewData: FinalOverviewData[];
 };
 
-const OverviewCard = ({ sortedData }: Props) => {
+const OverviewCard = ({ overviewData }: Props) => {
   const [finalData, setFinalData] = useState<FinalOverviewData[]>([]);
 
   useEffect(() => {
-    setFinalData(sortedData);
-  }, [sortedData]);
+    setFinalData(overviewData);
+  }, [overviewData]);
 
   return (
     <>
