@@ -1,26 +1,19 @@
 {
   "compilerOptions": {
-    "target": "es5",
-    "lib": ["es6"],
-    "allowJs": true,
-    "strict": true,
-    "sourceMap": false,
-    "outDir": "./dist",
     "module": "commonjs",
-    "skipLibCheck": true,
-    "noImplicitAny": true,
+    "strict": true,
     "esModuleInterop": true,
-    "resolveJsonModule": true,
-    "moduleResolution": "node",
-    "emitDecoratorMetadata": true,
-    "experimentalDecorators": true,
     "allowSyntheticDefaultImports": true,
-    "forceConsistentCasingInFileNames": true,
+    "target": "es6",
+    "noImplicitAny": true,
+    "moduleResolution": "node",
+    "sourceMap": true,
+    "outDir": "dist",
     "baseUrl": ".",
     "paths": {
-      "*": ["node_modules", "src/*"]
-    },
+      "*": ["node_modules/*", "src/*"]
+    }
   },
   "exclude": ["node_modules"],
-  "include": ["./src/**/*"]
+  "include": ["src/**/*"]
 }

@@ -1,17 +1,12 @@
 import { Request, Response } from "express";
-import { truncateSync } from "fs";
 
-import bikeOverview, { BikeOverviewSchema } from "../db/schemas/bikeSchema";
+import { OverviewData, jsonOverviewData } from "../bikeOverviewData";
 
-type GetAllData = () => Promise<BikeOverviewSchema[]>;
-
-const getAllDataService: GetAllData = () => {
-  return bikeOverview.find().exec();
-};
+type GetAllData = () => OverviewData[];
 
 export const getAllOverviews = async (req: Request, res: Response) => {
   try {
-    res.json(await getAllDataService());
+    res.json(await jsonOverviewData);
   } catch (error) {
     res.status(404).json({ msg: "No items found" });
   }
