@@ -12,28 +12,28 @@
 
 ## Getting started with the server-side
 
-### Working on the project
+### Server in development mode:
 
 - Move into the project directory: `cd ~/YOUR_PROJECTS_DIRECTORY`
 - Move into the server directory: `cd server`
 - Install the dependencies: `yarn install` or `npm install`
 - Run the development task: `yarn dev` or `npm run dev`
-- Starts a server running at http://localhost:5050/api/v1/overviews
-- You can also define a port in the .env, but remember to change the PORT in the `cd client/App.tsx` file: http://localhost:{PORT}/api/v1/overviews).
+- The server will run at http://localhost:5050/api/v1/overviews
+- You can also define a port in the .env, but remember to change the PORT in the `client: App.tsx` file: http://localhost:{PORT}/api/v1/overviews).
 
-### Run the server in production mode:
+### Server in production mode:
 
 - Run the build task: `yarn build` or `npm run build`
 - Copy the .csv file in the `src` and paste it in the `dist`
 - Run the production task: `yarn start` or `npm run start`
 
-#### IMPORTANT: if you change the PORT you need also change it in the `cd client/App.tsx` file
+#### IMPORTANT: if you change the PORT you need also change it in the `client - App.tsx` file
 
-#### IMPORTANT: do not delete the `overviewData.csv` either from `src` folder, if you do, the app with break.
+#### IMPORTANT: do not delete the `overviewData.csv` from `src` or `dist` folders, if you do, the app will crash.
 
 ## Run the test in the server-side:
 
-- Move into the server directory: `cd server`
+- In the server directory: `cd server`
 - First start the server: `yarn dev` or `npm run dev`
 - In another terminal run the tests while the server is running: `yarn test` or `npm run test`
 
@@ -42,12 +42,12 @@
 - Move into the server directory: `cd server`
 - First start the server: `yarn dev` or `npm run dev`
 
-#### IMPORTANT: you need to start the server before running the client. The data is fetched from the server-side. If you forget to start the server, start it and then reload the webpage in the client side.
+#### IMPORTANT: you need to start the server before running the client. The data is fetched from the server-side. If you forget to start the server, start it and then reload the webpage in the client-side.
 
 - In another terminal move into the client directory: `cd client`
 - Install the dependencies: `yarn install` or `npm install`
 
-- Runs the client-app in the development mode: `yarn start` or `npm start`
+- Run the client-app in the development mode: `yarn start` or `npm start`
 
 ### `yarn start`
 
