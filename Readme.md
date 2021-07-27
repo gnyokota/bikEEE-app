@@ -36,11 +36,12 @@
 
 ## Getting started with the client-side
 
-#### IMPORTANT: you need to start the server before running the client, because data is fetched from the server-side. If you forget to start the server, start it anf then reload the client page.
+#### IMPORTANT: you need to start the server before running the client, because data is fetched from the server-side. If you forget to start the server, start it and then reload the webpage.
 
 - Move into the server directory: `cd server`
 - First start the server: `yarn dev`
 - In another terminal move into the client directory: `cd client`
+- Install the dependencies: `yarn install`
 
 ### `yarn start`
 

@@ -42,20 +42,11 @@ describe("Overview service", () => {
   it("The overviews should be sorted by frequency  ", async () => {
     const response = await request(app).get("/api/v1/overviews");
     expect(response.status).toBe(200);
-    expect(response.body[0].advertisedFrequency).toBeGreaterThan(
-      response.body[1].advertisedFrequency
-    );
 
-    expect(response.body[1].advertisedFrequency).toBeGreaterThan(
-      response.body[2].advertisedFrequency
-    );
-
-    expect(
-      response.body[response.body.length - 2].advertisedFrequency
-    ).toBeLessThan(response.body[0].advertisedFrequency);
-
-    expect(
-      response.body[response.body.length - 1].advertisedFrequency
-    ).toBeLessThan(response.body[0].advertisedFrequency);
+    for (let n = 0; n < response.body.length - 1; n++) {
+      expect(response.body[n].advertisedFrequency).toBeGreaterThanOrEqual(
+        response.body[n + 1].advertisedFrequency
+      );
+    }
   });
 });
