@@ -56,8 +56,8 @@ See the section about [deployment](https://facebook.github.io/create-react-app/d
 
 ### Additional topics I will tackle:
 
-1. The docker files are a further step, they will allow me to connect my Web App with the database. Tehrefore instead of getting the data from the .csv file, I will get the data from de DB.
+1. The docker files are a further step, they will allow me to connect my Web App with the database. Therefore instead of getting the data from the .csv file, I will get the data from de DB.
 
 2. Create filters to sort the products by most frequently advertised, least frequently advertised, by average price, by manufacturer, etc.
 
-3. Create another section for buyers and sellers. They will have different permissions that will allow then to perform different tasks, such as, add a review, add advertsing and buying experience. For it, I will imprement the use of tokens with JSON Web Token(JWT) and different routes with React-router.
+3. Create another section for buyers and sellers. They will have different permissions that will allow them to perform different tasks, such as, add a review, add advertsing and buying experience. For it, I will imprement different routes with React-router and the use of tokens with JSON Web Token(JWT).
