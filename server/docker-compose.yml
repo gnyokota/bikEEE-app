@@ -1,31 +1,21 @@
 version: "3.6"
+
 services:
   app:
+    container_name: node_mongo
+    restart: always
     build: .
     ports:
-      - 5050:5050
+      - "5050:5050"
     env_file: .env
     depends_on:
-      - db
-  db:
-    container_name: postgresql_db
-    image: postgres
-    environment:
-      POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: password
-      POSTGRES_DB: bikeee-db
+      - mongo
+  mongo:
+    container_name: mongo
+    image: mongo
     ports:
-      - 8080:5432
+      - "27017:27107"
     volumes:
-      - db-data:/var/lib/postgresql/data
-  pgadmin:
-    container_name: pgadmin4
-    image: dpage/pgadmin4
-    ports:
-      - 8000:80
-    environment:
-      PGADMIN_DEFAULT_EMAIL: pgadmin4@pgadmin.org
-      PGADMIN_DEFAULT_PASSWORD: admin
-      restart: unless-stopped
+      - data:/data/db
 volumes:
-  db-data:
+  data:

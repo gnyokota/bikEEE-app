@@ -12,11 +12,11 @@
   },
   "dependencies": {
     "cors": "^2.8.5",
+    "csvtojson": "^2.0.10",
     "express": "^4.17.1",
     "fast-csv": "^4.3.6",
-    "node-postgres": "^0.6.2",
-    "pg": "^8.6.0",
-    "postgres-migrations": "^5.1.1"
+    "mongoose": "^5.13.3",
+    "node-postgres": "^0.6.2"
   },
   "devDependencies": {
     "@types/cors": "^2.8.12",

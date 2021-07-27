@@ -1,14 +1,16 @@
-FROM node:latest
+FROM node:16.5-alpine
 
-WORKDIR /app 
+WORKDIR /usr/src/app
 
-COPY . .
+COPY package*.json ./
 
 RUN yarn install 
+
+COPY . .
 
 RUN yarn build 
 
 EXPOSE 5050
 
-CMD yarn start
+CMD ["yarn","start"]
 
