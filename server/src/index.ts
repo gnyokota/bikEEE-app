@@ -19,3 +19,5 @@ app.listen(PORT, () => {
 
 // docker-compose up
 // docker-compose down -v
+// docker ps
+//docker inspect postgresID

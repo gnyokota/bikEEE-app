@@ -1,7 +1,7 @@
 import React from "react";
 
 const BikeCard = () => {
-  return <div>Bike card</div>;
+  return <div className="card">Bike card</div>;
 };
 
 export default BikeCard;
