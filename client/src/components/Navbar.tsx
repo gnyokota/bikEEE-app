@@ -1,7 +1,5 @@
 import React from "react";
 
-import logo from "../img/bucket-policy-public.png";
-
 import "./styles/Navbar.scss";
 
 const Navbar = () => {
@@ -11,7 +9,7 @@ const Navbar = () => {
         <div className="navbar__logo">
           <img
             className="navbar__logo__img"
-            src={logo}
+            src="/img/bucket-policy-public.png"
             alt="kleinanzeigen-logo"
           />
           <span className="navbar__logo__span">Kostenlos. Einfach. Lokal</span>

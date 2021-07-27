@@ -7,6 +7,6 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
-app.use("/api/v1/overview", router);
+app.use("/api/v1/overviews", router);
 
 export default app;

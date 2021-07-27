@@ -8,29 +8,16 @@
 
 .filterbar {
   height: 100%;
-  margin: 1rem 17rem;
+  margin: 1rem 8rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
 
   &__span {
     color: $white;
     font-family: 2rem;
     font-weight: bold;
-  }
-
-  &__select {
-    background-color: $secondary;
-    border: 1px solid $border;
-    padding: 0.3rem 1rem;
-    color: $text;
-    font-size: 1rem;
-    border-radius: 8px;
-
-    input[type="text"] {
-      color: $text;
-      font-size: 1rem;
-    }
   }
 }
 
@@ -41,5 +28,7 @@
 
   .filterbar {
     margin: 1rem;
+    align-items: center;
+    justify-content: center;
   }
 }

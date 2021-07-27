@@ -1,12 +1,13 @@
 #nabvar {
   width: 100vw;
-  height: 3rem;
+  min-height: 3rem;
 }
 
 .navbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   margin: 1rem 14rem;
 
   &__logo {
@@ -50,10 +51,10 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
 
     &__logo {
-      justify-content: center;
+      text-align: center;
     }
 
     &__list {

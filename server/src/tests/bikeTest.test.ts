@@ -4,7 +4,7 @@ import app from "../index";
 
 describe("Overview service", () => {
   it("Should get back all overviews", async () => {
-    const response = await request(app).get("/api/v1/overview");
+    const response = await request(app).get("/api/v1/overviews");
 
     expect(response.status).toBe(200);
     expect(response.body.length).toBe(14);
