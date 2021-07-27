@@ -53,3 +53,11 @@ The build is minified and the filenames include the hashes.\
 Your app is ready to be deployed!
 
 See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+
+### Additional topics you would tackle:
+
+1. The docker files are a further step, they will allow me to connect my Web App with the database. Tehrefore instead of getting the data from the .csv file, I will get the data from de DB.
+
+2. Create filters to sort the products by most frequently advertised, least frequently advertised, by average price, by manufacturer, etc.
+
+3. Create another section for buyers and sellers. They will have different permissions that will allow then to perform different tasks, such as, add a review, add advertsing and buying experience. For it, I will imprement the use of tokens with JSON Web Token(JWT) and different routes with React-router.
