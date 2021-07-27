@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
+import Header from "./components/Header";
 
-import FilterBar from "./components/FilterBar";
 import Navbar from "./components/Navbar";
 import OverviewScreeen from "./components/Overview/OverviewScreeen";
 
@@ -26,7 +26,7 @@ const App = () => {
       setIsLoading(false);
       setOverviewData(fectchedData);
     } catch (error) {
-      throw new Error(error.message);
+      console.log(error.message);
     }
   };
 
@@ -36,7 +36,7 @@ const App = () => {
   return (
     <div className="App">
       <Navbar />
-      <FilterBar />
+      <Header />
       {isLoading ? (
         <h3 className="loading-text">Loading data...</h3>
       ) : (

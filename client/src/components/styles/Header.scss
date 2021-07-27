@@ -1,12 +1,12 @@
 @import "../../variables";
 
-#filterbar {
+#header {
   background-color: $primary;
   width: 100vw;
   height: 4rem;
 }
 
-.filterbar {
+.header {
   height: 100%;
   margin: 1rem 8rem;
   display: flex;
@@ -22,11 +22,11 @@
 }
 
 @media only screen and (min-device-width: 375px) and (max-device-width: 812px) and (-webkit-min-device-pixel-ratio: 3) {
-  #filterbar {
+  #header {
     height: 6rem;
   }
 
-  .filterbar {
+  .header {
     margin: 1rem;
     align-items: center;
     justify-content: center;
