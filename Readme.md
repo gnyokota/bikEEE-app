@@ -8,7 +8,7 @@
 ### Mobile version:
 
 <br>
-<img src='client/public/img/iPhone.png' alt='Mobile version'/>
+<img width="500px" src='client/public/img/iPhone.png' alt='Mobile version'/>
 
 ## Getting started with the server-side
 
