@@ -68,7 +68,7 @@ See the section about [deployment](https://facebook.github.io/create-react-app/d
 
 ### Additional topics I will tackle:
 
-1. The docker files are for a further step, they will allow me to connect my Web App with the database. Therefor, instead of getting the data from the .csv file, I will get the data from de DB.
+1. The docker files are for a further step, they will allow me to connect my Web App with the database. Therefore, instead of getting the data from the .csv file, I will get the data from de DB.
 
 2. Create filters in the client-side to sort the products by most frequently advertised, least frequently advertised, by average price, by manufacturer, etc.
 
