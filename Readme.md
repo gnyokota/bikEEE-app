@@ -26,7 +26,7 @@
 ### Server in production mode:
 
 - Run the build task: `yarn build` or `npm run build`
-- Copy the .csv file in the `src` and paste it in the `dist`
+- Copy the .csv file in the `src` and paste it in the `dist` folder
 - Run the production task: `yarn start` or `npm run start`
 
 #### IMPORTANT: if you change the PORT you need also change it in the `client - App.tsx` file
