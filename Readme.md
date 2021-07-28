@@ -33,7 +33,7 @@
 
 #### IMPORTANT: do not delete the `overviewData.csv` from `src` or `dist` folders, if you do, the app will crash.
 
-## Run the test in the server-side:
+### Run the test in the server-side:
 
 - In the server directory: `cd server`
 - First start the server: `yarn dev` or `npm run dev`
