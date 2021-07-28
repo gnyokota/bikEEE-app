@@ -1,5 +1,3 @@
-import { useEffect, useState } from "react";
-
 import { FinalOverviewData } from "../../App";
 
 import "./styles/Overview.scss";
