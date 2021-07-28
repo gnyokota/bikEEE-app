@@ -9,7 +9,7 @@
 
 <br>
 <p align="center">
-<img style="text-align:center" width="500px" src='client/public/img/iPhone.png' alt='Mobile version'/>
+<img style="text-align:center" width="300px" src='client/public/img/iPhone.png' alt='Mobile version'/>
 </p>
 
 ## Getting started with the server-side
