@@ -3,12 +3,14 @@
 ### Web version:
 
 <br>
-<img src='client/public/img/Screenshot.png' alt='web version'/>
+<img style="text-align:center" src='client/public/img/Screenshot.png' alt='web version'/>
 
 ### Mobile version:
 
 <br>
-<img width="500px" src='client/public/img/iPhone.png' alt='Mobile version'/>
+<p align="center">
+<img style="text-align:center" width="500px" src='client/public/img/iPhone.png' alt='Mobile version'/>
+</p>
 
 ## Getting started with the server-side
 
