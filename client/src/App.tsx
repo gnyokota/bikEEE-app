@@ -38,7 +38,7 @@ const App = () => {
       {isLoading ? (
         <h3 className="loading-text">Loading data...</h3>
       ) : (
-        <OverviewScreeen overviewData={overviewData} />
+        <OverviewScreeen fecthedOverviewData={overviewData} />
       )}
     </div>
   );

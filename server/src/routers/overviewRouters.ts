@@ -1,5 +1,5 @@
 import express from "express";
-import { getAllOverviews } from "../service/bikeService";
+import { getAllOverviews } from "../controller/overviewController";
 
 const router = express.Router();
 

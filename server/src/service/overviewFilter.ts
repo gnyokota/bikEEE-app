@@ -1,6 +1,4 @@
-import { Request, Response } from "express";
-
-import { jsonOverviewData } from "../bikeOverviewData";
+import { getJsonData } from "../bikeOverviewData";
 
 export type FinalOverviewData = {
   Make: string;
@@ -9,10 +7,12 @@ export type FinalOverviewData = {
   averagePrice: number;
 };
 
-export const getAllOverviews = async (req: Request, res: Response) => {
+export const getSortedByFrequency = async () => {
   try {
-    const responseData = await jsonOverviewData;
+    const responseData = await getJsonData();
+
     let filteredData: FinalOverviewData[] = [];
+
     const filterOverviewData = (model: string) => {
       const filteredByModel = responseData?.filter((overview) => {
         return overview.Model.toLowerCase()
@@ -48,8 +48,8 @@ export const getAllOverviews = async (req: Request, res: Response) => {
       a.advertisedFrequency < b.advertisedFrequency ? 1 : -1
     );
 
-    res.json(sortedData);
+    return sortedData;
   } catch (error) {
-    res.status(404).json({ msg: "No items found" });
+    throw new Error(error.message);
   }
 };

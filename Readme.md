@@ -72,4 +72,6 @@ See the section about [deployment](https://facebook.github.io/create-react-app/d
 
 3. Run unit tests for the frontend;
 
-4. Create another section for buyers and sellers. They will have different permissions that will allow them to perform different tasks, such as, add a review, add advertising and buying experience. For it, I will implement different routes with React-router and the use of tokens with JSON Web Token(JWT).
+4. In the overviewCard component, set a dynamic number to slice the array, if the items 3 and 4 have the same frequency of advertising, both should be displayed.
+
+5. Create another section for buyers and sellers. They will have different permissions that will allow them to perform different tasks, such as, add a review, add advertising and buying experience. For it, I will implement different routes with React-router and the use of tokens with JSON Web Token(JWT).

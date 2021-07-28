@@ -4,13 +4,13 @@ import OverviewCard from "./OverviewCard";
 import "./styles/Overview.scss";
 
 type Props = {
-  overviewData: FinalOverviewData[];
+  fecthedOverviewData: FinalOverviewData[];
 };
 
-const OverviewScreeen = ({ overviewData }: Props) => {
+const OverviewScreeen = ({ fecthedOverviewData }: Props) => {
   return (
     <div id="card-wrapper">
-      <OverviewCard overviewData={overviewData} />
+      <OverviewCard fecthedOverviewData={fecthedOverviewData} />
     </div>
   );
 };

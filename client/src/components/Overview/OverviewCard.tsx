@@ -5,22 +5,16 @@ import { FinalOverviewData } from "../../App";
 import "./styles/Overview.scss";
 
 type Props = {
-  overviewData: FinalOverviewData[];
+  fecthedOverviewData: FinalOverviewData[];
 };
 
-const OverviewCard = ({ overviewData }: Props) => {
-  const [finalData, setFinalData] = useState<FinalOverviewData[]>([]);
-
-  useEffect(() => {
-    setFinalData(overviewData);
-  }, [overviewData]);
-
+const OverviewCard = ({ fecthedOverviewData }: Props) => {
   return (
     <>
-      {!finalData[0] ? (
+      {!fecthedOverviewData[0] ? (
         <h3 className="loading-text">Loading data...</h3>
       ) : (
-        finalData.slice(0, 3).map((items) => (
+        fecthedOverviewData.slice(0, 3).map((items) => (
           <div className="card" key={items.Model}>
             <h2 className="card__title">Bike Model: {items.Model}</h2>
             <img

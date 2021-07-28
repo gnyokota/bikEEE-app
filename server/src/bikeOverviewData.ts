@@ -10,8 +10,11 @@ export type OverviewData = {
   Date: Date;
 };
 
-export const jsonOverviewData = csvtojson()
-  .fromFile(path.resolve(__dirname, `overviewData.csv`))
-  .then((json) => {
-    return json;
-  });
+export const getJsonData = () => {
+  const jsonOverviewData = csvtojson()
+    .fromFile(path.resolve(__dirname, `overviewData.csv`))
+    .then((json) => {
+      return json;
+    });
+  return jsonOverviewData;
+};
