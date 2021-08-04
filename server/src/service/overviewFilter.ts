@@ -39,13 +39,19 @@ export const getSortedByFrequency = async () => {
   try {
     let filteredData: FinalOverviewData[] = [];
 
-    filteredData.push((await filterByModel("ec5")).slice(-1)[0]);
-    filteredData.push((await filterByModel("et9")).slice(-1)[0]);
-    filteredData.push((await filterByModel("beryll")).slice(-1)[0]);
-    filteredData.push((await filterByModel("juna")).slice(-1)[0]);
-    filteredData.push((await filterByModel("dirtdrifter")).slice(-1)[0]);
-    filteredData.push((await filterByModel("velossi")).slice(-1)[0]);
-    filteredData.push((await filterByModel("mandara")).slice(-1)[0]);
+    const models = [
+      "ec5",
+      "et9",
+      "beryll",
+      "juna",
+      "dirtdrifter",
+      "velossi",
+      "mandara",
+    ];
+
+    for (let i = 0; i < models.length; i++) {
+      filteredData.push((await filterByModel(models[i])).slice(-1)[0]);
+    }
 
     const sortedData = filteredData?.sort((a, b) =>
       a.advertisedFrequency > b.advertisedFrequency ? -1 : 1
