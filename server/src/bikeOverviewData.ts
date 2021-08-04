@@ -11,10 +11,9 @@ export type OverviewData = {
 };
 
 export const getJsonData = async () => {
-  const jsonOverviewData = await csvtojson()
-    .fromFile(path.resolve(__dirname, `overviewData.csv`))
-    .then((json) => {
-      return json;
-    });
-  return jsonOverviewData;
+  const jsonOverviewData = await csvtojson().fromFile(
+    path.resolve(__dirname, `overviewData.csv`)
+  );
+  const json: OverviewData[] = await jsonOverviewData;
+  return json;
 };

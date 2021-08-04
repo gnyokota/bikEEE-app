@@ -31,6 +31,7 @@ const App = () => {
   useEffect(() => {
     fecthOverviewData();
   }, []);
+
   return (
     <div className="App">
       <Navbar />

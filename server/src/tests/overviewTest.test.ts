@@ -1,4 +1,5 @@
 import request from "supertest";
+import { getJsonData } from "../bikeOverviewData";
 
 import app from "../index";
 
@@ -36,7 +37,9 @@ describe("Overview service", () => {
       sum += +item.advertisedFrequency;
     });
 
-    expect(sum).toBe(14);
+    const initialData = await getJsonData();
+
+    expect(sum).toBe(initialData.length);
   });
 
   it("The overviews should be sorted by frequency  ", async () => {
