@@ -10,12 +10,22 @@ type FinalOverviewData = {
   averagePrice: number;
 };
 
+const models = [
+  "ec5",
+  "et9",
+  "beryll",
+  "juna",
+  "dirtdrifter",
+  "velossi",
+  "mandara",
+];
+
 describe("Overview service", () => {
   it("Should get back all overviews", async () => {
     const response = await request(app).get("/api/v1/overviews");
 
     expect(response.status).toBe(200);
-    expect(response.body.length).toBe(7);
+    expect(response.body.length).toBe(models.length);
     expect(response.body[0]).toHaveProperty("Make");
     expect(response.body[0]).toHaveProperty("Model");
     expect(response.body[0]).toHaveProperty("advertisedFrequency");
