@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import {useState, useEffect} from "react";
 import Header from "./components/Header";
 
 import Navbar from "./components/Navbar";
@@ -24,7 +24,7 @@ const App = () => {
       setIsLoading(false);
       setOverviewData(fectchedData);
     } catch (error) {
-      console.log(error.message);
+      console.log((error as Error).message);
     }
   };
 

@@ -1,4 +1,4 @@
-import { getJsonData } from "../bikeOverviewData";
+import {getJsonData} from "../bikeOverviewData";
 
 export type FinalOverviewData = {
   Make: string;
@@ -31,7 +31,7 @@ const filterByModel = async (model: string) => {
 
     return finalData;
   } catch (error) {
-    throw new Error(error.message);
+    throw new Error((error as Error).message);
   }
 };
 
@@ -59,6 +59,6 @@ export const getSortedByFrequency = async () => {
 
     return sortedData;
   } catch (error) {
-    throw new Error(error.message);
+    throw new Error((error as Error).message);
   }
 };
