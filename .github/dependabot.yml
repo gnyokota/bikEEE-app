@@ -14,8 +14,6 @@ updates:
       separator: "-"
     labels:
       - "Dependabot"
-    commit-message:
-      prefix: "fix: update"
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
