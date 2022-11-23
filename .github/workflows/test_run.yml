@@ -1,4 +1,4 @@
-name: Run tests automatically
+name: Run tests
 
 on: [pull_request]
 
