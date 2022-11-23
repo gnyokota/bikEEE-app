@@ -1,0 +1,18 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory:
+      - "/client"
+      - "/server"
+    target-branch: master
+    schedule:
+      interval: "daily"
+    pull-request-branch-name:
+      separator: "-"
+    labels:
+      - "Dependabot"
+    commit-message:
+      prefix: "fix: update"
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
