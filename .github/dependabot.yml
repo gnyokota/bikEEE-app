@@ -9,6 +9,10 @@ updates:
     groups:
       client-minor-patch:
         update-types: ["minor", "patch"]
+    ignore:
+      # vite only accepts sass ^1 as an optional peer dependency
+      - dependency-name: "sass"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "npm"
     directory: "/server"
