@@ -12,7 +12,7 @@ describe("App", () => {
   afterEach(() => vi.restoreAllMocks());
 
   it("shows loading text, then the top 3 cards", async () => {
-    (global as any).fetch = vi.fn().mockResolvedValue({ json: async () => sample });
+    (globalThis as any).fetch = vi.fn().mockResolvedValue({ json: async () => sample });
     render(<App />);
     expect(screen.getByText("Loading data...")).toBeInTheDocument();
     expect(await screen.findByText("Bike Model: EC 5")).toBeInTheDocument();
@@ -25,7 +25,7 @@ describe("App", () => {
 
   it("calls the overviews endpoint", async () => {
     const fetchMock = vi.fn().mockResolvedValue({ json: async () => sample });
-    (global as any).fetch = fetchMock;
+    (globalThis as any).fetch = fetchMock;
     render(<App />);
     await screen.findByText("Bike Model: EC 5");
     expect(fetchMock).toHaveBeenCalledWith("http://localhost:5050/api/v1/overviews");
@@ -33,7 +33,7 @@ describe("App", () => {
 
   it("keeps showing loading text when the request fails", async () => {
     vi.spyOn(console, "log").mockImplementation(() => {});
-    (global as any).fetch = vi.fn().mockRejectedValue(new Error("down"));
+    (globalThis as any).fetch = vi.fn().mockRejectedValue(new Error("down"));
     render(<App />);
     await screen.findByText("Loading data...");
     expect(screen.queryByText(/Bike Model/)).not.toBeInTheDocument();
