@@ -9,10 +9,10 @@ const sample = [
 ];
 
 describe("App", () => {
-  afterEach(() => jest.restoreAllMocks());
+  afterEach(() => vi.restoreAllMocks());
 
   it("shows loading text, then the top 3 cards", async () => {
-    (global as any).fetch = jest.fn().mockResolvedValue({ json: async () => sample });
+    (global as any).fetch = vi.fn().mockResolvedValue({ json: async () => sample });
     render(<App />);
     expect(screen.getByText("Loading data...")).toBeInTheDocument();
     expect(await screen.findByText("Bike Model: EC 5")).toBeInTheDocument();
@@ -24,7 +24,7 @@ describe("App", () => {
   });
 
   it("calls the overviews endpoint", async () => {
-    const fetchMock = jest.fn().mockResolvedValue({ json: async () => sample });
+    const fetchMock = vi.fn().mockResolvedValue({ json: async () => sample });
     (global as any).fetch = fetchMock;
     render(<App />);
     await screen.findByText("Bike Model: EC 5");
@@ -32,8 +32,8 @@ describe("App", () => {
   });
 
   it("keeps showing loading text when the request fails", async () => {
-    jest.spyOn(console, "log").mockImplementation(() => {});
-    (global as any).fetch = jest.fn().mockRejectedValue(new Error("down"));
+    vi.spyOn(console, "log").mockImplementation(() => {});
+    (global as any).fetch = vi.fn().mockRejectedValue(new Error("down"));
     render(<App />);
     await screen.findByText("Loading data...");
     expect(screen.queryByText(/Bike Model/)).not.toBeInTheDocument();
